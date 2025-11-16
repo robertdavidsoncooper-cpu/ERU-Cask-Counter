@@ -1,0 +1,5 @@
+{
+  "name": "ERU Cask Counter",
+  "description": "An application to calculate the total ERUs (Equivalent Repair Units) for various types of coopered casks based on different repair operations performed in a day.",
+  "requestFramePermissions": []
+}
